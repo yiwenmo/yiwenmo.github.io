@@ -21,7 +21,7 @@ export default function Home() {
           {/* <Link href="https://github.com/yiwenmo" target="_blank" rel="noopener noreferrer" className="hover:underline">Github</Link> */}
           <Link href="#projects" className="hover:underline">Projects</Link>
           <Link href="#blog" className="hover:underline">Blog</Link>
-          <Link href="/CV_2025_yiwenmo.pdf" target="_blank" className="hover:underline">CV</Link>
+          <Link href="/CV_2026_yiwenmo.pdf" target="_blank" className="hover:underline">CV</Link>
           <Link href="https://github.com/yiwenmo" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</Link>
           <Link href="https://hackmd.io/@winniemyiwen" target="_blank" rel="noopener noreferrer" className="hover:underline">HackMD</Link>
           <Link href="https://www.linkedin.com/in/winniemo" target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</Link>
