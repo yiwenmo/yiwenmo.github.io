@@ -18,7 +18,11 @@ const entries: Entry[] = [
     title: "Ph.D. in Geographic Information Science",
     org: "School of Geographical Sciences and Urban Planning, Arizona State University",
     period: "2026 – Present",
-    points: ["Research interests: GeoAI, graph neural networks, human-centered spatial modeling, public health and disaster resilience"],
+    points: [
+      "Advised by Prof. Wenwen Li, CICI Lab (Cyberinfrastructure & Computational Intelligence Lab)",
+      "Research interests: GeoAI, graph neural networks, human-centered spatial modeling, public health and disaster resilience",
+    ],
+    link: { label: "CICI Lab", href: "https://cici.lab.asu.edu/" },
   },
   {
     logo: "/logos/AC_logo.png",
@@ -39,7 +43,7 @@ const entries: Entry[] = [
     logo: "/logos/NTU_logo.jpeg",
     logoAlt: "NTU Logo",
     title: "M.S. in Civil Engineering",
-    org: "National Taiwan University, Geomatics & AI",
+    org: "Department of Civil Engineering, Surveying and Geospatial Engineering Division, National Taiwan University",
     period: "2021 – 2023",
     points: [
       "Awarded 2023 Dean’s Honor (Top 1%)",
@@ -100,9 +104,9 @@ export default function AboutMe() {
                   href={e.link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block mt-3 text-sm text-gray-600 underline underline-offset-4 decoration-gray-300 hover:text-gray-900 hover:decoration-gray-900"
+                  className="inline-block mt-4 text-xs uppercase tracking-[0.15em] text-gray-600 underline underline-offset-[6px] decoration-gray-300 hover:text-gray-900 hover:decoration-gray-900 transition-colors"
                 >
-                  {e.link.label} →
+                  {e.link.label}
                 </a>
               )}
             </li>

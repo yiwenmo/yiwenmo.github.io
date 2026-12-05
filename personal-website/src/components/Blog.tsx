@@ -3,9 +3,9 @@ import SectionHeading from "@/components/SectionHeading";
 export default function Blog() {
   const posts = [
     {
-      title: "2026 Fall PhD Application Journey",
+      title: "PhD Application Journey",
       link: "https://hackmd.io/@winniemyiwen/PhDapplication",
-      description: "A detailed write-up of my US PhD application process — what I did, what I learned, and tips for future applicants (in Chinese)."
+      description: "How I applied to US PhD programs, shared for anyone who needs it (in Chinese)."
     },
     {
       title: "PyTorch Installation",
@@ -35,7 +35,7 @@ export default function Blog() {
               href={post.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="block p-6 rounded-xl border border-gray-200 bg-white hover:bg-gray-50 hover:border-gray-300 hover:shadow-sm transition"
+              className="block p-6 border border-gray-200 bg-white hover:border-gray-900 transition-colors duration-300"
             >
               <h3 className="font-semibold mb-2 text-gray-900">{post.title}</h3>
               <p className="text-gray-500 text-sm">{post.description}</p>
@@ -46,9 +46,9 @@ export default function Blog() {
           href="https://hackmd.io/@winniemyiwen"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block mt-6 text-sm text-gray-500 hover:text-gray-900"
+          className="inline-block mt-8 text-xs uppercase tracking-[0.15em] text-gray-500 underline underline-offset-[6px] decoration-gray-300 hover:text-gray-900 hover:decoration-gray-900 transition-colors"
         >
-          All notes on HackMD →
+          All notes on HackMD
         </a>
       </div>
     </section>

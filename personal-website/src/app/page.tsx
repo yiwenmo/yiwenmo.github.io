@@ -16,7 +16,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="h-screen flex flex-col justify-center items-center text-center">
         <h1 className="text-5xl font-bold mb-6">Winnie Mo</h1>
-        <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 px-6 text-gray-50">
+        <div className="flex flex-wrap justify-center gap-x-7 gap-y-2 px-6 text-gray-50 font-serif text-lg">
           <Link href="#about" className="hover:underline">About</Link>
           {/* <Link href="https://github.com/yiwenmo" target="_blank" rel="noopener noreferrer" className="hover:underline">Github</Link> */}
           <Link href="#projects" className="hover:underline">Projects</Link>
